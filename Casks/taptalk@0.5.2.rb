@@ -23,8 +23,17 @@ cask "taptalk@0.5.2" do
   uninstall quit: "talk.tap.app"
 
   zap trash: [
-    "~/Library/Application Support/TapTalk",
-    "~/Library/Caches/talk.tap.app",
-    "~/Library/Preferences/talk.tap.app.plist",
-  ]
+        "~/Library/Application Support/FluidAudio/Models/nemotron-multilingual",
+        "~/Library/Application Support/FluidAudio/Models/parakeet-eou-streaming",
+        "~/Library/Application Support/FluidAudio/Models/parakeet-tdt-0.6b-v3",
+        "~/Library/Application Support/talk.tap.app",
+        "~/Library/Caches/talk.tap.app",
+        "~/Library/HTTPStorages/talk.tap.app",
+        "~/Library/Preferences/talk.tap.app.plist",
+        "~/Library/Saved Application State/talk.tap.app.savedState",
+      ],
+      rmdir: [
+        "~/Library/Application Support/FluidAudio/Models",
+        "~/Library/Application Support/FluidAudio",
+      ]
 end
