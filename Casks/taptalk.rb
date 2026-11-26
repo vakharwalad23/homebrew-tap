@@ -1,6 +1,6 @@
 cask "taptalk" do
-  version "0.6.0"
-  sha256 "ebba698c84ae7c454535d6bbaefaae8e1cc8fd88a805153999bcf92e78518091"
+  version "0.7.0"
+  sha256 "b53b7ef52ad2ea903e70311a06bd0c864e5d4eba944afcdf35d72620c7e13800"
 
   url "https://github.com/vakharwalad23/tap-talk/releases/download/v#{version}/TapTalk-#{version}.dmg"
   name "TapTalk"
